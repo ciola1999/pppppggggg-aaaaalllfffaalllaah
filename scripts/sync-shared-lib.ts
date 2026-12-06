@@ -103,6 +103,14 @@ const filesToCopy = [
   // Bank soal & mesin hitung skor murni (Fase 3+).
   "lib/validations/ujian-bank-soal.ts",
   "lib/validations/ujian-bank-soal.test.ts",
+  // Pelaksanaan ujian, jadwal, remedial, kunci semester, & jenis nilai bawaan (Fase 4+).
+  "lib/validations/jenis-nilai-bawaan.json",
+  "lib/validations/kunci-nilai.ts",
+  "lib/validations/kunci-nilai.test.ts",
+  "lib/validations/ujian-pelaksanaan.ts",
+  "lib/validations/ujian-pelaksanaan.test.ts",
+  // Utilitas penulis Excel tanpa dependensi (Fase 5: ekspor statistik & analisis butir).
+  "lib/client/xlsx-writer.ts",
 ];
 
 const desktopSrc = join(import.meta.dir, "../../web-desktop/src");
